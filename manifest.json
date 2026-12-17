@@ -6,13 +6,9 @@
    "17841435062656292"
   ],
   "facebook_organic": [
-   "1437823186089741",
-   "105986595938134"
+   "1437823186089741"
   ],
-  "tiktok_organic": [
-   "_0006yBk-naLF6_JYbLTMHi7bA6yzW8heqi9",
-   "_000Mm3NfJjrOkLDmTRQ9c4abwjEhCKxyMxF"
-  ]
+  "tiktok_organic": []
  },
  "items": [
   {
@@ -194,6 +190,14 @@
     "نور البيان"
    ],
    "thumb_offset_ms": 8000
+  }
+ ],
+ "posted": [
+  {
+   "n": 1,
+   "youtube": "https://www.youtube.com/watch?v=tpSPI7Vo66o",
+   "instagram_lawh.sajid": "18144572104626481",
+   "facebook_lawh": "1437823186089741_122115657753562393"
   }
  ]
 }
