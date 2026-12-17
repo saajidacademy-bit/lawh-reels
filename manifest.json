@@ -2,8 +2,9 @@
  "accounts": {
   "youtube": "219445",
   "instagram": [
-   "17841465817805331",
-   "17841435062656292"
+   "17841435062656292",
+   "17841475391945394",
+   "17841465817805331"
   ],
   "facebook_organic": [
    "1437823186089741"
@@ -199,5 +200,11 @@
    "instagram_lawh.sajid": "18144572104626481",
    "facebook_lawh": "1437823186089741_122115657753562393"
   }
- ]
+ ],
+ "rules": {
+  "instagram_17841465817805331": "saajid_academy_11: try; currently lacks publish permission",
+  "facebook_moaz_page": "not connected yet; start from first slot at/after 2026-12-18T17:00+02:00 once connected",
+  "facebook_academy_page_105986595938134": "NEVER post (user request)",
+  "tiktok": "stopped (URL refused)"
+ }
 }
