@@ -224,7 +224,7 @@
    "n": 2,
    "instagram_lawh.sajid": "18139601371662456",
    "facebook_lawh": "1437823186089741_122115796059562393",
-   "youtube": "PENDING (Windsor free plan: 1 upload/day, resets 10:00 Cairo)",
+   "youtube": "https://www.youtube.com/watch?v=ChCieYmUzVM",
    "instagram_moaz": "FAILED server error x2"
   },
   {
@@ -243,7 +243,6 @@
   "youtube_limit": "Windsor free plan = 1 YouTube upload/day (reset midnight PT = 10:00 Cairo). YouTube queue runs one per day."
  },
  "youtube_queue": [
-  2,
   3,
   4,
   5,
