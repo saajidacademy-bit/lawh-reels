@@ -75,7 +75,7 @@
   {
    "n": 4,
    "id": "e1-r4",
-   "slot": "2026-12-19T01:00:00+02:00",
+   "slot": "2026-12-18T19:00:00+02:00",
    "video_url": "https://raw.githubusercontent.com/saajidacademy-bit/lawh-reels/main/e1-r4.mp4",
    "thumb_url": "https://raw.githubusercontent.com/saajidacademy-bit/lawh-reels/main/thumb-e1-r4.jpg",
    "title": "مصحف المعلّم من الداخل | أدوات الشرح على المصحف | لوح الحافظ",
@@ -115,7 +115,7 @@
   {
    "n": 6,
    "id": "e1-r6",
-   "slot": "2026-12-20T01:00:00+02:00",
+   "slot": "2026-12-19T19:00:00+02:00",
    "video_url": "https://raw.githubusercontent.com/saajidacademy-bit/lawh-reels/main/e1-r6.mp4",
    "thumb_url": "https://raw.githubusercontent.com/saajidacademy-bit/lawh-reels/main/thumb-e1-r6.jpg",
    "title": "التفسير والمتشابهات | وتحدّي القرآن للطلاب | لوح الحافظ",
@@ -155,7 +155,7 @@
   {
    "n": 8,
    "id": "e2-r2",
-   "slot": "2026-12-21T01:00:00+02:00",
+   "slot": "2026-12-20T19:00:00+02:00",
    "video_url": "https://raw.githubusercontent.com/saajidacademy-bit/lawh-reels/main/e2-r2.mp4",
    "thumb_url": "https://raw.githubusercontent.com/saajidacademy-bit/lawh-reels/main/thumb-e2-r2.jpg",
    "title": "نور البيان خطوة بخطوة | الحروف والحركات والكلمات | لوح الحافظ",
@@ -195,7 +195,7 @@
   {
    "n": 10,
    "id": "e2-r4",
-   "slot": "2026-12-22T01:00:00+02:00",
+   "slot": "2026-12-21T19:00:00+02:00",
    "video_url": "https://raw.githubusercontent.com/saajidacademy-bit/lawh-reels/main/e2-r4.mp4",
    "thumb_url": "https://raw.githubusercontent.com/saajidacademy-bit/lawh-reels/main/thumb-e2-r4.jpg",
    "title": "الحروف للأطفال | عربي و Arabic Letters for Kids | لوح الحافظ",
@@ -253,7 +253,7 @@
   10
  ],
  "schedule": {
-  "instagram_facebook_tiktok": "every 12h starting Fri 18 Dec 13:00 Cairo (after Jumuah): 13:00 and 01:00",
-  "youtube": "one Short per day at 13:05 Cairo, items in order (youtube_queue)"
+  "instagram_facebook_tiktok": "fixed daily 13:00 and 19:00 Cairo (from FB data: 12-15 and 18-21 best; 21:00-06:00 weakest)",
+  "youtube": "one Short per day at 19:05 Cairo, items in order (youtube_queue)"
  }
 }
